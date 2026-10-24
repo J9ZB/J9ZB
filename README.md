@@ -1,6 +1,6 @@
 <div align="left">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=32&duration=1000&pause=1000&color=F70000&random=true&width=435&lines=nerd;omg+hacks)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=32&duration=1000&pause=1000&color=F70000&random=true&width=435&lines=hi;%D9%87%D9%84%D8%A7;hello;hola)](https://git.io/typing-svg)
 </div>
 
 ---
