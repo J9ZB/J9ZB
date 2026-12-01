@@ -30,7 +30,7 @@ password-cracking/    zone-based-firewall/  router-hardening/
 aws-kms-encryption/   aws-cloudtrail/       aws-config-lambda/
 forensics-autopsy/    ftk-imager/           live-acquisition/
 $ ls projects/
-icmp-flood-ids/       network-traffic-classifier/
+trapdoor/             icmp-flood-ids/       network-traffic-classifier/
 defence-in-depth/     aws-cloud-security/   benefits-navigator/
 ```
 
